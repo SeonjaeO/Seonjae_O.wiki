@@ -15,6 +15,9 @@
 
 2학기 측량학II 잘 부탁드립니다!!
 
+![image](https://github.com/SeonjaeO/Seonjae_O/assets/144030126/b1a9ed25-ab91-438b-add8-fce738c49905)
+
+
 
 
 > 숙제 #01
