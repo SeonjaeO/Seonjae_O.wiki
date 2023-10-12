@@ -1,26 +1,123 @@
 # 1. Get a shapefile for any area in Korea
+* 배경지도 설정
 
-배경지도로 오픈스트리트맵을 불러옵니다.
+배경지도 : 오픈스트리트맵
 
 <img width="1280" alt="스크린샷 2023-10-06 191940" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/761c997c-cc1b-4616-8fa0-b76809f6560a">
 
+***
 
-행정구역 SHP파일을 다운로드 합니다.
+* 시군구 행정구역 SHP 파일
+
+파일명 : sig.shp
+
+용량  : 20,994KB
+
+출처  : GIS DEVELOPER 
+
+총 객체 수 : 250
+
+필드 수 : 3
+
+필드 구성 : SIG_CD | SIG_ENG_NM | SIG_KOR_NM
 
 <img width="1280" alt="스크린샷 2023-10-06 191716" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/91c3a1fb-b8eb-430a-a987-b5632e231a39">
-
-
-다운로드한 행정구역 SHP파일을 불러옵니다.
-
 <img width="1280" alt="스크린샷 2023-10-06 192513" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/bc41fa80-9517-44bf-8fce-6b8241eaca49">
+<img width="722" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/5fc86855-2451-4b1c-909c-67fe6f117d5e">
 
+속성테이블에 필드가 제대로 들어온 것을 확인할 수 있다.
 
-행정구역 SHP파일의 좌표계를 위 사이트에서 알려주는 EPSG:5179로 맞추어 줍니다.
+***
+
+* 좌표계 지정
+
+좌표계 : 투영 좌표계, Transverse Mercator, Korea 2000 / Unified CS, EPSG:5179
 
 <img width="752" alt="스크린샷 2023-10-06 192728" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/2edd1881-e22d-4efd-915d-355c2138b545">
 
+***
+
+* 시군구 행정구역 SHP 파일을 불러온 모습
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/c36bc986-1c0c-44f6-9412-196c01f11f02">
+
+
+***
+
+* 스프레드시트 자료 다운로드
+
+목적 : 
+
+파일명 : 시군구_인구동태건수_및_동태율_출생_사망_혼인_이혼__20231012115905.xlsx
+
+용량 : 
+
+출처 : 
+
+총 자료 수 : 
+
+필드 수 : 
+
+필드 명 : 
+
+
+<img width="240" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/dbdf7649-b86a-4ec5-a986-65ca0f194e4c">
+<img width="240" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/3a560d5c-b6e2-40de-831b-da7503e960a9">
+
+맨 오른쪽 위의 조회설정에서 항목은 자연증가건수(명)을 선택한다.
+
+행정구역별은 1,2 레벨을 선택한다.
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/469e6e58-9c22-496f-b41c-708ae23468ca">
+
+위와 같이 조회된다.
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/596c667e-106c-40f7-84c5-6bb5a3b42435">
+
+오른쪽 조회설정 옆의 다운로드를 누른다.
+
+파일 형태는 xlsx을 선택한다.
+
+시점 정렬은 오름차순을 선택한다.
+
+소수점은 수록자료형식과 동일을 선택한다.
+
+***
+
+
+* 스프레드 시트 자료 조정
+
+<img width="640" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/b8e0ce43-85ef-4413-9bfd-f2759c45ddb0">
+<img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/872d36c2-3fc5-420c-8d18-3d54f9c421d0">
+<img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/940ca289-4b77-4430-975e-1016604ecc62">
+<img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/29af57ed-8bdd-4c3c-86b7-43358130d9d9">
+<img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/55c40e72-4179-4c55-b61f-884a079fb675">
+
+* 지오코딩
+
+<img width="429" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/3c3bc25f-f8c6-4116-a029-8cdc74d33aae">
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/d33d16a5-fc52-43f4-84e4-cdfdc7482eb9">
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/514b3461-e1e2-4cdd-8bb4-b2c069330f98">
+<img width="863" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/0429d96d-a740-4a43-8e58-efd6cf72cdd6">
+
+
+
+원래 좌표계 이름
+속성테이블 필드, 고유코드등
+총 자료수, 필드 수
 
 # 2. Get a spreadsheet (csv or xls) for the area
+* 자료 가져오기
+
+***
+
+* 지오코딩
+
+가져온 자료에 위도, 경도 좌표가 누락된 부분이 있음. //구체적으로
+
+X-ray map을 통해 지오코딩을 시행한다.
+
+***
 
 엑셀 파일을 csv형식으로 저장해줍니다.
 
