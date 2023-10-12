@@ -1,7 +1,7 @@
 # 1. Get a shapefile for any area in Korea
 * 배경지도 설정
 
-배경지도 : 오픈스트리트맵
+배경지도는 오픈스트리트맵을 사용한다.
 
 <img width="1280" alt="스크린샷 2023-10-06 191940" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/761c997c-cc1b-4616-8fa0-b76809f6560a">
 
@@ -22,14 +22,22 @@
 필드 구성 : SIG_CD | SIG_ENG_NM | SIG_KOR_NM
 
 <img width="1280" alt="스크린샷 2023-10-06 191716" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/91c3a1fb-b8eb-430a-a987-b5632e231a39">
+
+가장 최신의 2023년 7월 업데이트를 다운로드 한다.
+
 <img width="1280" alt="스크린샷 2023-10-06 192513" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/bc41fa80-9517-44bf-8fce-6b8241eaca49">
+
+다운로드한 파일은 압축해제해 .shp 파일을 드래그해 불러온다.
+
 <img width="722" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/5fc86855-2451-4b1c-909c-67fe6f117d5e">
 
-속성테이블에 필드가 제대로 들어온 것을 확인할 수 있다.
+속성테이블을 열어 250개의 객체를 확인한다.
 
 ***
 
 * 좌표계 지정
+
+시군구 행정구역 shp파일의 좌표계를 지정한다.
 
 좌표계 : 투영 좌표계, Transverse Mercator, Korea 2000 / Unified CS, EPSG:5179
 
@@ -46,19 +54,19 @@
 
 * 스프레드시트 자료 다운로드
 
-목적 : 
+목적 : 현 국내 철도역과 인구 출생사망과의 관계를 보기 위함.
 
 파일명 : 시군구_인구동태건수_및_동태율_출생_사망_혼인_이혼__20231012115905.xlsx
 
-용량 : 
+용량 : 12KB
 
-출처 : 
+출처 : 통계청 KOSIS
 
-총 자료 수 : 
+총 객체 수 : 303
 
-필드 수 : 
+필드 수 : 2
 
-필드 명 : 
+필드 명 : 행정구역별 | 자연증가건수 (명)
 
 
 <img width="240" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/dbdf7649-b86a-4ec5-a986-65ca0f194e4c">
@@ -85,20 +93,52 @@
 ***
 
 
-* 스프레드 시트 자료 조정
+* 스프레드시트 자료 조정
 
 <img width="640" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/b8e0ce43-85ef-4413-9bfd-f2759c45ddb0">
+
+시군구 SHP파일과 불러온 스프레드시트의 파일 중 위와 같이 일반시 행정구역 안의 구 행정구역 같은 경우 셀 안의 내용이 서로 일치하지 않는다.
+
+이 부분을 찾아 수정한다.
+
 <img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/872d36c2-3fc5-420c-8d18-3d54f9c421d0">
+
+공백을 스프레드시트의 '찾기 및 바꾸기' 기능을 이용해 제거한다.
+
 <img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/940ca289-4b77-4430-975e-1016604ecc62">
 <img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/29af57ed-8bdd-4c3c-86b7-43358130d9d9">
+
+맨위에는 병합된 셀이 있다.
+
 <img width="739" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/55c40e72-4179-4c55-b61f-884a079fb675">
 
-* 지오코딩
+병합된 셀을 2줄로 분할해준다.
 
 <img width="429" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/3c3bc25f-f8c6-4116-a029-8cdc74d33aae">
+
+ROW 값을 조정해 필드명을 1행으로 조정한다.
+
+자연증가건수 (명) 필드의 형식을 String -> Integer 로 변경한다.
+
 <img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/d33d16a5-fc52-43f4-84e4-cdfdc7482eb9">
+
+속성테이블을 열어 303개의 객체를 확인한다.
+
+* 조인
+
+시군구 SHP파일 선택 > 속성 > 조인
+
 <img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/514b3461-e1e2-4cdd-8bb4-b2c069330f98">
+
+조인 레이어는 시군구 레이어를 선택한다.
+
+조인 필드는 행정구역별을 선택한다.
+
+대상 필드는 SIG_KOR_NM을 선택한다.
+
 <img width="863" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/0429d96d-a740-4a43-8e58-efd6cf72cdd6">
+
+250개의 객체가 모두 조인되었다.
 
 
 
