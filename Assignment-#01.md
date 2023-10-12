@@ -148,11 +148,11 @@ ROW 값을 조정해 필드명을 1행으로 조정한다.
 
 메뉴바에서 벡터 > 도형도구 > 중심점 선택
 
-사진
+<img width="443" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/ce7963f9-fc0e-44fc-8fb7-e05156675521">
 
 중심점 창에서 입력레이어와 중심점 파일이름 지정
 
-사진
+<img width="580" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/4502bcf1-5faa-4061-aa3e-e15443a9654a">
 
 정상적으로 실행이 된다면 아래 그림과 같이 속성자료가 점 형태의 공간데이터로 변환이 됨
 
