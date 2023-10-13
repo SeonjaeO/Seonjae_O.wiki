@@ -114,8 +114,18 @@
 
 병합된 셀을 2줄로 분할해준다.
 
+
+***
+
+* 스프레드시트 자료 불러오기
+
+<img width="203" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/3ccc5569-e70a-4ee2-86c5-0331bd9f5ca4">
+
+탐색기 왼쪽의 Add Spread sheet Layer ...를 클릭한다.
+
 <img width="429" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/3c3bc25f-f8c6-4116-a029-8cdc74d33aae">
 
+파일을 불러온 후
 ROW 값을 조정해 필드명을 1행으로 조정한다.
 
 자연증가건수 (명) 필드의 형식을 String -> Integer 로 변경한다.
@@ -177,57 +187,184 @@ ROW 값을 조정해 필드명을 1행으로 조정한다.
 # 2. Get a spreadsheet (csv or xls) for the area
 * 자료 가져오기
 
+목적 : 현 국내 철도역과 인구 출생사망과의 관계를 보기 위함.
+
+파일명 : 국가철도공단_철도역 정보_20210929.xlsx
+
+용량 : 506KB
+
+출처 : 국가철도공단_철도산업정보센터
+
+총 객체 수 : 215
+
+필드 수 : 24
+
+필드 명 : <html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/alpa3/AppData/Local/Packages/oice_16_974fa576_32c1d314_3321/AC/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/alpa3/AppData/Local/Packages/oice_16_974fa576_32c1d314_3321/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:1.0in .75in 1.0in .75in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:11.0pt;
+	font-family:굴림체, monospace;
+	mso-font-charset:129;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid black;
+	background:#FFCC99;
+	mso-pattern:black none;}
+ruby
+	{ruby-align:left;}
+rt
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:돋움, monospace;
+	mso-font-charset:129;
+	mso-char-type:none;
+	display:none;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+정렬번호 | 주소 | 출처 | 메인이미지경로 | 수정일 | 위도좌표 | 역종 | 역코드 | 역등급 | 관련노선 | 열차정차횟수 | 역이름 | 소속지사 | 역연혁 | 경도좌표 | 여객열차종류 | 역이름_중국어 | 스탬프경로 | 취급업무 | 역이름_영어 | 교통정보URL | 전화번호 | 역소개 | 입력일
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+
+
+
+</body>
+
+</html>
+
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/8e04b3de-a1f4-4f63-84f3-bd7d2e8149f8">
+
+
 ***
 
 * 지오코딩
 
-가져온 자료에 위도, 경도 좌표가 누락된 부분이 있음. //구체적으로
+가져온 자료에 위도, 경도 좌표가 누락된 부분이 있음.
+
+<img width="1280" alt="스크린샷 2023-10-13 113814" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/371ed369-bf33-4d8e-a571-d9114361de77">
 
 민간 GIS 분석회사인 biz-gis.com 에서 제작해 무료 배포하는 X-ray map을 사용해 변환
 
 단, 한번에 변환할 수 있는 양이 100개까지이므로 100개 이상 되는 경우 100개씩 구분하여 변환
 
-총 215개 이므로 3개로 분할하였음.
-
-//사진
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/93f003d9-f2b3-470f-97f3-387a345e5fc3">
 
 www.biz-gis.com의 메인화면에서 웹용 X-ray Map을 클릭
 
+<img width="1280" alt="스크린샷 2023-10-13 125230" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/c2ca3a8d-b67c-4c76-9be9-67b3d38eabc5">
+
 메인메뉴에서 추가 및 심볼 > Geocoding Tool 선택
 
-//사진
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/b59b15d1-6a5b-4ac5-b953-6335724e23de">
 
-지오코딩 메뉴창에서 엑셀파일 열기 클릭
+누락된 역들의 주소를 복사 > 주소가 포함된 문자열을 붙여넣기 > 문자열 정리 클릭
 
-//사진
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/ed2c5c54-475b-4bc6-9526-7be8098dabd3">
 
-지오코딩으로 변환할 엑셀파일 선택
+위와 같이 들어가는 것을 볼 수 있음
 
 주소에 해당하는 열을 선택 후 지오코딩 실행
 
-//사진
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/2767b6c5-a67e-4bc6-9992-8a496b87e261">
 
-지오코딩 실행결과 다음과 같이 x, y 좌표값이 담긴 CSV파일이 생성됨
+지오코딩 실행결과 다음과 같이 x, y 좌표값이 생성
 
-//사진
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/7e878611-998d-4cc3-a7ae-a448e77f1077">
 
-변환된 주소를 내보내기 위해 엑셀저장 클릭 > 경위도 좌표 선택 후 저장
+변환된 주소를 내보내기 위해 클립보드 복사 > 경위도 좌표 선택 후 엑셀에 붙여넣기
 
-//사진
+<img width="1280" alt="스크린샷 2023-10-13 150651" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/ee500b8e-4628-4a9d-a23a-7fd82dbd11b0">
+
+붙여넣기 후 시트 바깥 영역은 지워준다.
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/d8c1abc2-1581-4190-896a-583fda3a2272">
+
 
 ***
 
-엑셀 파일을 csv형식으로 저장해줍니다.
+* 스프레드시트 자료 불러오기
 
-<img width="631" alt="스크린샷 2023-10-06 193137" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/0f95613a-bac7-4819-bfb7-8e61eb94aace">
+<img width="203" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/3ccc5569-e70a-4ee2-86c5-0331bd9f5ca4">
 
+탐색기 왼쪽의 Add Spread sheet Layer ...를 클릭한다.
 
-구분자로 분리된 텍스트 불러오기 기능을 사용하여 저장한 csv파일을 QGIS 불러옵니다.
+<img width="1120" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/780fbefb-4158-41ed-9b46-c1771dd816b1">
 
-<img width="830" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/c4d83bc5-c933-4835-9ab6-66d817c42f46">
+파일을 불러온 후
+ROW 값을 조정해 필드명을 1행으로 조정한다.
 
+위도좌표, 경도좌 필드의 형식을 String -> Integer 로 변경한다.
 
-<img width="1280" alt="스크린샷 2023-10-06 194741" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/fc2aecb0-1351-41c7-a8b2-6a35225d8975">
+X 필드는 경도좌표를 선택한다.
 
+y 필드는 위도좌표를 선택한다.
 
-# 3. Perform georeferencing
+좌표계 : 경위도 좌표계, WGS 84 , EPSG:4326
+
+확인 버튼을 눌러 불러온다.
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/82e81b9e-4e3f-414e-aa36-ef9743309266">
+
+위의 그림과 같이 불러와진다.
+
+<img width="981" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/ef96040b-2e45-4e75-9384-841028a2449c">
+
+속성테이블 클릭 > 자료가 215개 불러와진 것을 확인할 수 있다.
+
+3. Perform georeferencing
