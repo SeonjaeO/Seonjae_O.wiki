@@ -414,7 +414,7 @@ y 필드는 위도좌표를 선택한다.
 ***
 
 
-3. Perform georeferencing
+# 3. Perform georeferencing
 
 국가철도공단에서 4차 국가철도망 사진 다운로드
 
@@ -435,4 +435,29 @@ y 필드는 위도좌표를 선택한다.
 포인터 추가하기 기능을 사용해 최소 4개 이상 포인터를 추가한다.
 
 <img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/a8c2760d-f0f3-4bc4-9698-9cf7c7ac05ae">
+
+변환설정 클릭
+
+변환유형 : 선형
+
+리샘플링 방법 : 최근린이웃
+
+대상공간 참조시스템 : 현재 프로젝트 좌표계 ( EPSG:3857 - WGS 84 / Pseudo-Mercator )
+
+프로젝트 좌표계를 사용하지 않으면 레스터가 출력되지 않는다.
+
+<img width="542" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/b0d3f593-dffe-4c6b-a8e0-f57186406a49">
+
+지오레퍼런싱 시작 클릭
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/d5d9d3ed-ec3d-4b37-97d9-e52ae7b20454">
+
+지오레퍼런싱이 아래와 같이 잘 진행된 것을 볼 수 있다.
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/7a54b56b-e5c0-47dc-84f8-741c7ca94364">
+
+<img width="300" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/cd31cd63-e688-4873-96fa-89bdcfa6e1d5">
+<img width="300" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/1b344060-a2c0-4e97-aa06-eb3c21e1fa14">
+<img width="300" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/09f54558-152c-4c89-9662-ae075b9fce94">
+<img width="300" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/af1beb43-eb86-424e-aaa2-7e30c12167ac">
 
