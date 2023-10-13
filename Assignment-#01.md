@@ -367,4 +367,72 @@ y 필드는 위도좌표를 선택한다.
 
 속성테이블 클릭 > 자료가 215개 불러와진 것을 확인할 수 있다.
 
+***
+
+* 자료 분석
+
+시군구 레이어 선택 > 속성테이블 열기 > 서식을 이용하여 객체선택 필터링 선택
+
+<img width="981" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/ed8fad63-86dd-4b06-98b5-92e779e15e4f">
+
+자연증가건수(명) 필드에서 '보다 작음'을 선택하고 0을 입력하면 자연증가건수(명)이 0보다 작은 객체가 모두 선택된다.
+
+<img width="981" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/180244c0-2c5c-417a-abfa-521d14f5d02c">
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/8666668b-38b1-43c5-a6a4-a715794585ae">
+
+2022년 기준 (출생자수-사망자수)>=0 인 지역은 아래와 같다.
+
+서울특별시 성동구, 강서구, 영등포구, 서초구, 송파구, 강동구
+
+부산광역시 북구, 강서구
+
+대구광역시 북구, 달성군
+
+인천광역시 연수구
+
+광주광역시 북구, 광산구
+
+대전광역시 유성구
+
+울산광역시 북구
+
+세종특별자치시
+
+경기도 : 수원시 권선구, 수원시 영통구, 성남시 분당구, 안양시 동안구, 평택시, 안산시 단원구. 고양시 덕양구, 과천시, 오산시, 시흥시, 의왕시, 하남시, 용인시 기흥구, 용인시 수지구, 김포시, 화성시, 광주
+
+충척북도 : 청주시 흥덕구, 청주시 청원구
+
+충청남도 : 천안시 서북구
+
+경상남도 : 창원시 성산구
+
+철도역과 인구 증감의 영향이 있을까 의문이 들어 수행했지만 실제로는 인구가 감소한 지역이 너무 많다.
+
+2022년 만 두고 보았기 때문에 코로나19의 사망자수가 많이 집계되어 위와 같이 나타났을 수도 있다.
+
+***
+
+
 3. Perform georeferencing
+
+국가철도공단에서 4차 국가철도망 사진 다운로드
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/8439e818-dc5c-43a9-b53e-72c2b258803e">
+
+레스터 > 지오레퍼런스 클릭
+
+<img width="322" alt="스크린샷 2023-10-13 160036" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/ebc9fd57-d987-41b9-9253-4b1004df62bd">
+
+레스터 열기 클릭
+
+<img width="158" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/80b11ae3-6f09-4666-b44e-4235b77afb0d">
+
+다운로드한 4차 국가철도망 사진 불러오기
+
+<img width="640" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/f9c194b9-53cc-43f3-9ea0-699d2cc00589">
+
+포인터 추가하기 기능을 사용해 최소 4개 이상 포인터를 추가한다.
+
+<img width="1280" alt="image" src="https://github.com/SeonjaeO/Seonjae_O/assets/144030126/a8c2760d-f0f3-4bc4-9698-9cf7c7ac05ae">
+
